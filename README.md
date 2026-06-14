@@ -80,3 +80,9 @@ cluster_id
 ==================================================
 🎉 PIPELINE EXECUTION SUCCESSFUL IN 1.84 SECONDS!
 ==================================================
+
+
+
+
+
+to understand this project: https://gemini.google.com/share/f047f8cc5d0a
